@@ -1,0 +1,40 @@
+/* ProductDetails.css */
+.product-details {
+    margin: 50px auto; /* centers the div horizontally */
+    padding: 20px;
+    border: 1px solid #ddd;
+    max-width: 400px;
+    text-align: center; /* centers text and buttons */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+.product-details img {
+    margin: 20px 0;
+}
+
+.product-details button,
+.back-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.product-details button {
+    background-color: #28a745; /* Add to Cart button color */
+    color: white;
+    margin-right: 10px; /* space between buttons */
+}
+
+.back-btn {
+    background-color: #333; /* Back button color */
+    color: white;
+    text-decoration: none;
+}
+
+.button-group {
+    margin-top: 20px;
+}
